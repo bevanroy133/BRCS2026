@@ -1,0 +1,2 @@
+# README AI SECURITY & NETWORKING
+- This folder contains AI and network security projects. -- LoRA fine-tuning an existing AI model(LiquidAI LFM2.5-350M) to detect network intrusions and a packet-analysis pipeline that checks traffic against firewall policies, detects and classifies attacks with gradient-boosted decision-tree models (LightGBM) trained from scratch, and writes STIX-style threat reports. Reports are included for these projects. There are also some other projects detailing common network security attacks and some CEH labwork. 
